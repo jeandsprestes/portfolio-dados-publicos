@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Relatório de Violência Política de Gênero — Versão Tarjada para Portfólio</title>
+<style>
+  :root {
+    --bg: #f4f1ea;
+    --surface: #fbf9f4;
+    --ink: #141513;
+    --ink-soft: #333731;
+    --muted: #5c6058;
+    --line: #d4cfc3;
+    --archive: #164e3f;
+    --seal: #a92c22;
+    --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    --serif: Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 15px; line-height: 1.58; overflow-wrap: anywhere;
+  }
+  .topbar {
+    border-bottom: 1px solid var(--line); background: var(--surface);
+    padding: 10px 16px; font-family: var(--mono); font-size: 12px;
+  }
+  .topbar-inner {
+    width: min(100%, 960px); margin: 0 auto; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .topbar a { color: var(--archive); font-weight: 700; text-decoration: none; }
+  .wrap { width: min(100% - 2rem, 960px); margin: 0 auto; padding: 28px 0 60px; }
+
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 20px; margin-bottom: 24px; }
+  .stamp {
+    display: inline-block; font-family: var(--mono); font-size: 11px; font-weight: 800;
+    padding: 3px 8px; border: 1px solid var(--ink); background: #e8e4d8; margin-bottom: 10px; letter-spacing: 0.06em;
+  }
+  h1 { font-family: var(--serif); font-size: clamp(1.6rem, 3.2vw, 2.3rem); line-height: 1.18; margin: 0 0 10px; }
+  .lead { color: var(--ink-soft); margin: 0 0 14px; max-width: 72ch; }
+  .dl-btn {
+    display: inline-block; background: var(--archive); color: #fff; text-decoration: none;
+    padding: 8px 14px; font-family: var(--mono); font-size: 12px; font-weight: 700;
+  }
+
+  .summary-box {
+    background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--ink);
+    padding: 16px 18px; margin-bottom: 26px;
+  }
+  .summary-box h2 { font-family: var(--serif); font-size: 1.12rem; margin: 0 0 8px; }
+  .summary-box ul { margin: 0; padding-left: 18px; color: var(--ink-soft); }
+  .summary-box li { margin-bottom: 6px; }
+
+  .kpis {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px;
+    border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    padding: 14px 0; margin-bottom: 24px;
+  }
+  .kpi b { font-family: var(--mono); font-size: 1.35rem; display: block; }
+  .kpi span { font-size: 0.8rem; color: var(--muted); }
+
+  .cat-sec { margin-bottom: 30px; }
+  .cat-sec > h2 {
+    font-family: var(--serif); font-size: 1.25rem; border-bottom: 2px solid var(--ink);
+    padding-bottom: 6px; margin: 0 0 14px;
+  }
+  .cat-sec > h2 small { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+
+  .ep {
+    background: var(--surface); border: 1px solid var(--line); padding: 14px 16px; margin-bottom: 12px;
+  }
+  .ep-head {
+    display: flex; flex-wrap: wrap; gap: 8px 14px; font-family: var(--mono); font-size: 11px; color: var(--muted);
+    margin-bottom: 5px; align-items: center;
+  }
+  .ep-num { font-weight: 800; color: var(--ink); }
+  .ep-ts { margin-left: auto; color: var(--archive); font-weight: 700; }
+  .ep h3 { font-size: 1rem; margin: 0 0 6px; line-height: 1.3; }
+  .ep-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.84rem; color: var(--ink-soft); margin-bottom: 8px; }
+  .ep-ana { margin: 0 0 8px; font-size: 0.9rem; color: var(--ink-soft); }
+  blockquote {
+    margin: 0; padding: 8px 12px; background: #efece3; border-left: 3px solid var(--muted);
+    font-size: 0.88rem; color: var(--ink); font-style: italic;
+  }
+  .tag-redact {
+    display: inline-block; background: #141513; color: #f4f1ea;
+    font-family: var(--mono); font-size: 0.75em; font-weight: 700;
+    padding: 1px 6px; letter-spacing: 0.03em; font-style: normal;
+  }
+  footer {
+    margin-top: 28px; padding-top: 12px; border-top: 1px solid var(--line);
+    font-family: var(--mono); font-size: 11px; color: var(--muted);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+  
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner"><a href="../../index.html">&larr; Voltar ao portfólio (Jean Prestes)</a><span>EXEMPLO 03 · RELATÓRIO DE VIOLÊNCIA POLÍTICA DE GÊNERO (VERSÃO TARJADA)</span></div></div>
+<div class="wrap">
+  <header>
+    <div class="stamp">VERSÃO PÚBLICA TARJADA · DADOS IDENTIFICADORES REMOVIDOS NA ORIGEM</div>
+    <h1>Mapeamento de Falas Machistas e Violência Política de Gênero — 1 Ano de Câmara Municipal (2026)</h1>
+    <p class="lead">
+      Demonstração integral do relatório produzido a partir da transcrição local e separação de vozes de <strong>37 sessões ordinárias (76,58 horas · 7.173 falas)</strong> de uma Câmara Municipal do interior da Bahia. Por critério ético e preservação institucional, todos os nomes, o município, entidades locais, datas exatas e links de vídeo foram substituídos por identificadores neutros.
+    </p>
+    <div style="margin-top:14px;"><a class="dl-btn" href="Relatorio_Violencia_Politica_Genero_Preservado.pdf" target="_blank" rel="noopener">Baixar versão PDF A4 tarjada &nearr;</a></div>
+  </header>
+
+  <div class="kpis">
+    <div class="kpi"><b>37 sessões</b><span>76,58h de áudio transcritas localmente</span></div>
+    <div class="kpi"><b>7.173 falas</b><span>90,9% atribuídas por assinatura vocal</span></div>
+    <div class="kpi"><b>698 &rarr; 29</b><span>candidatas triadas &rarr; episódios validados</span></div>
+    <div class="kpi"><b>3 categorias</b><span>15 falas diretas · 6 silenciamentos · 8 denúncias</span></div>
+  </div>
+
+  <div class="summary-box">
+    <h2>Principais padrões identificados ao longo de 1 ano</h2>
+    <ul>
+      <li><strong>Estereótipo, paternalismo e desqualificação (15 episódios):</strong> ataques personalizados a gestoras públicas (redução ao espaço doméstico, ridicularização de formação), infantilização/tutela de mulheres e invalidação emocional ou psicológica.</li>
+      <li><strong>Interrupções e silenciamento (6 episódios):</strong> cortes ríspidos em plenário, reclamações de critério desigual na fila de fala e minimização de conflitos atribuídos a gênero.</li>
+      <li><strong>Denúncias formais em plenário e em ata (8 episódios):</strong> registros reiterados ao longo de todo o ano feitos pelas duas únicas vereadoras da Casa — incluindo pedido formal de formação em violência política de gênero e relato de esgotamento na última sessão do ano.</li>
+    </ul>
+  </div>
+
+  
+        <section class="cat-sec">
+          <h2>1 · Estereótipo, paternalismo ou desqualificação <small>(15 registros)</small></h2>
+          
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #01</span>
+                <span>Fev/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Infantilização de professora universitária (&#x27;a menina&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR A</span></span>
+                <span><strong>Alvo / contexto:</strong> <span class="tag-redact">PROFESSORA UNIVERSITÁRIA / ONG</span></span>
+              </div>
+              <p class="ep-ana">Chama repetidamente uma professora universitária e dirigente de ONG de &#x27;a menina&#x27;, enquanto trata os colegas homens pelo título formal (&#x27;vereador <span class="tag-redact">VEREADOR D</span>&#x27;, &#x27;vereador <span class="tag-redact">VEREADOR E</span>&#x27;, &#x27;vereador <span class="tag-redact">VEREADOR B</span>&#x27;).</p>
+              <blockquote>&quot;eu conversei com a menina aqui, o vereador <span class="tag-redact">VEREADOR D</span>, o vereador <span class="tag-redact">VEREADOR E</span> (...) eu como assinei também, conversei com a menina, eu vou votar a favor&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #02</span>
+                <span>Fev/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Redução da autoridade de secretária ao espaço doméstico</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR A</span></span>
+                <span><strong>Alvo / contexto:</strong> <span class="tag-redact">GESTORA MUNICIPAL A</span> (Finanças)</span>
+              </div>
+              <p class="ep-ana">Ataca a <span class="tag-redact">GESTORA MUNICIPAL A</span> como &#x27;essa mulher, autoritária, metida&#x27; e reduz sua autoridade ao ambiente doméstico (&#x27;você pode mandar até na sua casa lá&#x27;).</p>
+              <blockquote>&quot;<span class="tag-redact">GESTORA MUNICIPAL A</span>, é <span class="tag-redact">GESTORA MUNICIPAL A</span>, rapaz, a gente só vê queixa dessa mulher, autoritária, metida (...) você pode mandar até na sua casa lá, mas na prefeitura é coisa de passagem&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #03</span>
+                <span>Mar/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Estereótipo tradicional na homenagem do Dia da Mulher</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR B</span></span>
+                <span><strong>Alvo / contexto:</strong> Mulheres (homenagem Dia da Mulher)</span>
+              </div>
+              <p class="ep-ana">Em discurso alusivo ao Dia Internacional da Mulher, recorre à ideia tradicional de que &#x27;a mulher foi formada do homem&#x27;. (Contexto de homenagem, não de ataque.)</p>
+              <blockquote>&quot;sabendo também que a mulher foi formada do homem é uma parceria desde a criação&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #04</span>
+                <span>Mar/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Tom tutelar/paternalista (&#x27;melhorou muito&#x27;, &#x27;é para o seu bem&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR B</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana">Avalia de modo paternalista a conduta da vereadora <span class="tag-redact">VEREADORA 2</span> (&#x27;a vossa excelência até melhorou muito e que continue assim&#x27;) e diz que a repreensão em plenário é &#x27;para o seu bem&#x27; e para &#x27;não ficar criando tanta coisa para dar trabalho&#x27;.</p>
+              <blockquote>&quot;a gente está falando é para o seu bem (...) para você não ficar assim criando tanta coisa para estar dando trabalho a gente (...) porque suja a imagem da Câmara&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #05</span>
+                <span>Abr/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Ridicularização da formação acadêmica de gestora (&#x27;essa mulher&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR A</span></span>
+                <span><strong>Alvo / contexto:</strong> <span class="tag-redact">GESTORA MUNICIPAL A</span> (Finanças)</span>
+              </div>
+              <p class="ep-ana">Ridiculariza os títulos acadêmicos da <span class="tag-redact">GESTORA MUNICIPAL A</span> (&#x27;nível superior, mestrado, doutorado, PHD&#x27;) referindo-se a ela como &#x27;essa mulher&#x27; e sugerindo contratar outra pessoa para &#x27;dar uma aula a ela&#x27;.</p>
+              <blockquote>&quot;têm um nível superior, é mestrado, é doutorado, é PHD. Quando essa mulher veio para cá... Adiantou de quê? Nada.&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #06</span>
+                <span>Mai/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Tutela invocando o pai da vereadora (&#x27;em consideração ao seu pai&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR B</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana">Pressiona a vereadora <span class="tag-redact">VEREADORA 2</span> a se retratar adotando tom paternalista e invocando a figura paterna (&#x27;estou falando para o seu bem, até em consideração ao seu pai... para evitar um mal maior&#x27;). <span class="tag-redact">VEREADORA 2</span> rebate na sequência exigindo autonomia .</p>
+              <blockquote>&quot;estou falando para o seu bem eu estou falando até em consideração seu pai que eu gosto muito dele... faça essa retratação aí para evitar um mal maior&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #07</span>
+                <span>Mai/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Tratamento diminutivo e pejorativo (&#x27;primeira ministra&#x27;, &#x27;coisinha&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR A</span></span>
+                <span><strong>Alvo / contexto:</strong> Gestora municipal (Saúde/Finanças)</span>
+              </div>
+              <p class="ep-ana">Critica uma gestora municipal usando apelido irônico (&#x27;a primeira ministra lá&#x27;) e o diminutivo depreciativo &#x27;coisinha&#x27; (&#x27;o dinheiro não é seu não, coisinha&#x27;).</p>
+              <blockquote>&quot;a primeira ministra lá disse que não queria nem dar as passagens... o dinheiro não é seu não coisinha&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #08</span>
+                <span>Jun/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Ironia (&#x27;a dona aí do dinheiro&#x27;) e antecipação a crítica de machismo</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR A</span></span>
+                <span><strong>Alvo / contexto:</strong> Gestora municipal</span>
+              </div>
+              <p class="ep-ana">Chama gestora municipal de &#x27;a dona aí do dinheiro&#x27; e interrompe a própria fala dizendo que vai se calar &#x27;porque acha que eu estou falando que é mulher&#x27;.</p>
+              <blockquote>&quot;a dona aí do dinheiro quem comanda que eu não vou mais eu vou quietar porque acha que eu estou falando que é mulher&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #09</span>
+                <span>Jun/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Intimidação (&#x27;está caladinha, por quê?&#x27;) e desqualificação da pauta de gênero</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR C</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 1</span> e Presidente da <span class="tag-redact">SINDICATO LOCAL</span></span>
+              </div>
+              <p class="ep-ana">Interpela a vereadora <span class="tag-redact">VEREADORA 1</span> em tom intimidador repetindo &#x27;você está calada / está caladinha, por quê?&#x27;, estende a provocação à presidente do sindicato (&#x27;estão todas caladinhas&#x27;) e desqualifica preventivamente o debate de gênero (&#x27;se fosse ao inverso... seria, ah, é porque eu sou mulher&#x27;).</p>
+              <blockquote>&quot;Está calada. Você está calada. Está caladinha, por quê? (...) Se fosse ao inverso que estivesse acontecendo, seria, ah, é porque eu sou mulher (...) a presidente da <span class="tag-redact">SINDICATO LOCAL</span>, estão todas caladinhas.&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #10</span>
+                <span>Ago/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Ataque pessoal (&#x27;soberba dessa mulher&#x27;, &#x27;voltar para <span class="tag-redact">OUTRO ESTADO</span> estudar&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR A</span></span>
+                <span><strong>Alvo / contexto:</strong> <span class="tag-redact">GESTORA MUNICIPAL A</span> (Finanças)</span>
+              </div>
+              <p class="ep-ana">Mistura crítica administrativa com desqualificação pessoal e paternalismo contra a <span class="tag-redact">GESTORA MUNICIPAL A</span> (&#x27;a soberba dessa mulher&#x27;, &#x27;que ela tivesse voltado para <span class="tag-redact">OUTRO ESTADO</span> para estudar mais um pouquinho&#x27;).</p>
+              <blockquote>&quot;a soberba dessa mulher se ela tivesse feito o que eu pedi né que ela tivesse voltado para <span class="tag-redact">OUTRO ESTADO</span> para estudar mais um pouquinho&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #11</span>
+                <span>Ago/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Desqualificação moral (&#x27;tem que ser mais humilde&#x27;, &#x27;orgulho&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR B</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana">Durante debate de projeto de lei, personaliza a crítica cobrando comportamento submisso da vereadora (&#x27;a vereadora tem que ser mais humilde... querer ficar com orgulho&#x27;), provocando reação imediata dela exigindo respeito.</p>
+              <blockquote>&quot;a vereadora tem que ser mais humilde (...) querer ficar com orgulho, não, não é assim não, gente&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #12</span>
+                <span>Ago/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Normalização de assédio em grupo de WhatsApp (&#x27;não aguenta&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR D</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 1</span></span>
+              </div>
+              <p class="ep-ana">Em resposta à denúncia de violência política feita por <span class="tag-redact">VEREADORA 1</span>, admite ter dito que ela &#x27;não aguenta&#x27; brincadeiras/fotos no grupo de WhatsApp, tentando minimizar o episódio como brincadeira de grupo (embora peça desculpas ao final).</p>
+              <blockquote>&quot;a gente brincava botava foto lá aí a vereadora eu falei não aguenta (...) se isso tudo lhe ofendeu eu lhe peço perdão&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #13</span>
+                <span>Out/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Ridicularização de BO e tom paternalista (&#x27;ficar no canto dela&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR D</span></span>
+                <span><strong>Alvo / contexto:</strong> <span class="tag-redact">GESTORA MUNICIPAL A</span> (Finanças)</span>
+              </div>
+              <p class="ep-ana">Ridiculariza boletim de ocorrência registrado pela <span class="tag-redact">GESTORA MUNICIPAL A</span> (&#x27;até caso de piada&#x27;) e sugere em tom paternalista que &#x27;era melhor ela ficar no canto dela&#x27;.</p>
+              <blockquote>&quot;até caso de piada, né, ela deveria se informar melhor (...) era melhor ela ficar no canto dela&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #14</span>
+                <span>Nov/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Estigmatização da saúde mental (&#x27;loucura&#x27;, &#x27;exame de sanidade mental&#x27;, &#x27;CAPS&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR C</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 2</span> (ausente na sessão)</span>
+              </div>
+              <p class="ep-ana">Durante aparte enquanto <span class="tag-redact">VEREADORA 1</span> falava (e na ausência de <span class="tag-redact">VEREADORA 2</span>), desqualifica a saúde mental da colega chamando sua conduta de &#x27;loucura&#x27; e propondo &#x27;exame de sanidade mental&#x27; e &#x27;um CAPS na Câmara&#x27;. (Contexto: o vereador relatava insatisfação por um episódio da sessão anterior em que alegou contato físico não consentido por parte de <span class="tag-redact">VEREADORA 2</span>.)</p>
+              <blockquote>&quot;não tenho condição de entender loucura de ninguém não, <span class="tag-redact">VEREADORA 1</span> (...) então vamos instituir nessa casa aqui exame de sanidade mental para entrar aqui (...) um CAPS na câmara&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #15</span>
+                <span>Dez/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Invalidação por comparação com &#x27;mulheres comportadas&#x27; do passado</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR B</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadoras <span class="tag-redact">VEREADORA 2</span> e <span class="tag-redact">VEREADORA 1</span></span>
+              </div>
+              <p class="ep-ana">Logo após <span class="tag-redact">VEREADORA 1</span> denunciar exclusão e violência política recorrente na última sessão do ano, invalida a denúncia comparando as atuais vereadoras a ex-parlamentares com quem &#x27;nunca teve nenhum problema, era união total&#x27;.</p>
+              <blockquote>&quot;já convivemos aqui com duas parlamentares com duas mulheres que nunca teve nenhum problema era união total&quot;</blockquote>
+            </article>
+            
+        </section>
+        
+        <section class="cat-sec">
+          <h2>2 · Interrupções, silenciamento e embates <small>(6 registros)</small></h2>
+          
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #16</span>
+                <span>Fev/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Corte de intervenção e menção a queixas recorrentes de cerceamento</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">PRESIDENTE DA CÂMARA</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana">O presidente corta intervenção de <span class="tag-redact">VEREADORA 2</span> em plenário e reage de forma defensiva citando acusações recorrentes de que ele &#x27;corta a fala&#x27; da vereadora.</p>
+              <blockquote>&quot;você tem seu espaço depois vocês falam que eu corto a fala depois fala o presidente corta a fala&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #17</span>
+                <span>Mai/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Tom ríspido após protesto por critério desigual na concessão da palavra</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">PRESIDENTE DA CÂMARA</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadoras <span class="tag-redact">VEREADORA 1</span> e <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana">Após <span class="tag-redact">VEREADORA 1</span> protestar contra critério desigual (&#x27;por que ele pode falar e a <span class="tag-redact">VEREADORA 2</span> não pode? Qual é o critério, senhor presidente?&#x27;), o presidente responde de modo ríspido (&#x27;a senhora escutou o que eu falei, vereadora?&#x27;) antes de conceder 3 minutos.</p>
+              <blockquote>&quot;a senhora escutou o que eu falei vereadora não a senhora escutou o que eu falei vereadora&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #18</span>
+                <span>Mai/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Preterição na fila de fala e interrupção (&#x27;não fala isso não, está criando situações&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADORA 1</span> / <span class="tag-redact">PRESIDENTE DA CÂMARA</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 1</span></span>
+              </div>
+              <p class="ep-ana"><span class="tag-redact">VEREADORA 1</span> reclama ter pedido a palavra antes de dois vereadores homens que falaram primeiro (&#x27;estou seguindo silenciada desde dezembro&#x27;); minutos depois, ao relatar negativa do carro da Câmara, é interrompida pelo presidente (&#x27;não fala isso não, aí tá criando situações&#x27;) que passa a palavra a outro vereador.</p>
+              <blockquote>&quot;eu pedi ao presidente, antes do vereador <span class="tag-redact">VEREADOR A</span> e antes do vereador <span class="tag-redact">VEREADOR B</span>... estou seguindo silenciada desde dezembro / [<span class="tag-redact">PRESIDENTE DA CÂMARA</span>]: não fala isso não, aí tá criando [situações]&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #19</span>
+                <span>Mai/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Minimização de conflito em plenário (&#x27;é porque é mulher, essas coisas&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADOR A</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 1</span></span>
+              </div>
+              <p class="ep-ana">Após <span class="tag-redact">VEREADORA 1</span> rebater tom irônico em aparte, o vereador minimiza o conflito reduzindo-o genericamente à questão de gênero (&#x27;acham que a gente está, é porque é mulher, é porque não fala, essas coisas, esse negócio&#x27;).</p>
+              <blockquote>&quot;as pessoas, às vezes veem, e acham que a gente está, é porque é mulher, é porque não fala, essas coisas, esse negócio&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #20</span>
+                <span>Ago/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Corte repetido de fala com expressão áspera (&#x27;é difícil bater a testa&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">PRESIDENTE DA CÂMARA</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana">Durante embate em plenário, o presidente corta reiteradamente a tentativa de fala de <span class="tag-redact">VEREADORA 2</span> e solta comentário áspero (&#x27;é difícil é bater a testa&#x27;).</p>
+              <blockquote>&quot;Vereadora, eu estou pedindo, por favor. (...) É difícil é bater a testa. Vereadora, por favor, vereadora.&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #21</span>
+                <span>Ago/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Ordem ríspida para calar em plenário (&#x27;vereadora, por favor, fica quieta&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">PRESIDENTE DA CÂMARA</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana">Durante discussão acalorada entre <span class="tag-redact">VEREADORA 2</span> e <span class="tag-redact">VEREADOR B</span>, o presidente manda a vereadora ficar quieta (&#x27;vereadora por favor fica quieta que ele tem o direito de resposta dele&#x27;).</p>
+              <blockquote>&quot;não é sua fala (...) vereadora por favor fica quieta que ele tem o direito de resposta dele&quot;</blockquote>
+            </article>
+            
+        </section>
+        
+        <section class="cat-sec">
+          <h2>3 · Denúncias de machismo e violência política em plenário <small>(8 registros)</small></h2>
+          
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #22</span>
+                <span>Abr/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Questionamento sobre ataques recorrentes a mulheres na gestão e intimidação</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADORA 2</span></span>
+                <span><strong>Alvo / contexto:</strong> Gestoras públicas e Vereadora <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana"><span class="tag-redact">VEREADORA 2</span> denuncia gestos de desdém/intimidação de colegas (&#x27;virar o olho&#x27;, &#x27;querendo me intimidar&#x27;) e questiona se os ataques recorrentes às secretárias <span class="tag-redact">GESTORA MUNICIPAL A</span> e (antes) <span class="tag-redact">EX-GESTORA MUNICIPAL</span> ocorrem por serem mulheres.</p>
+              <blockquote>&quot;Bato tanto nela e será que é porque é mulher? (...) Porque na gestão passada também batia <span class="tag-redact">EX-GESTORA MUNICIPAL</span> (...) não estou aqui para ser intimidada&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #23</span>
+                <span>Mai/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Denúncia formal em plenário e em ata de violência política contra a mulher</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADORA 2</span> / <span class="tag-redact">SECRETÁRIA DA MESA</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 2</span> (registrado em ata oficial)</span>
+              </div>
+              <p class="ep-ana"><span class="tag-redact">VEREADORA 2</span> denuncia em plenário (11/05) e faz constar na ata lida em 18/05 que sofre perseguição, violência de gênero e violência política contra a mulher por parte do vereador <span class="tag-redact">VEREADOR B</span>.</p>
+              <blockquote>&quot;tira minha família do meio viu porque eu respondo por mim eu sou mulher de garantir cada palavra... tudo que você está fazendo é violência de gênero violência política contra a mulher&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #24</span>
+                <span>Mai/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Denúncia de violências no grupo da Câmara (&#x27;se não aguenta, pede para sair&#x27;)</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADORA 1</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 1</span></span>
+              </div>
+              <p class="ep-ana"><span class="tag-redact">VEREADORA 1</span> relata em plenário violências veladas e escancaradas sofridas no grupo de WhatsApp da Câmara, omissão institucional da presidência e rótulos como &#x27;nervoso&#x27; e &#x27;vitimismo&#x27;.</p>
+              <blockquote>&quot;eu fui violentada no grupo da Câmara, visivelmente (...) foi dito com veemência, se não aguenta, pede para sair duas vezes (...) acham que é descompasso, que é nervoso, que é vitimismo&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #25</span>
+                <span>Jun/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Denúncia em ata de silenciamento e tratamento desigual a pautas de mulheres</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADORA 1</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadoras <span class="tag-redact">VEREADORA 1</span> e <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana">No balanço do 1º semestre, <span class="tag-redact">VEREADORA 1</span> pede registro em ata de que não é escutada internamente na Casa e aponta resistência diferenciada quando as pautas vêm da Secretaria de Políticas para as Mulheres.</p>
+              <blockquote>&quot;nós fomos silenciadas (...) como internamente eu não sou escutada eu estou falando do plenário para que <span class="tag-redact">SECRETÁRIA DA MESA</span> possa registrar em ata&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #26</span>
+                <span>Ago/2026 / Set/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Discurso formal contra machismo estrutural e pedido de formação em gênero</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADORA 1</span> / <span class="tag-redact">SECRETÁRIA DA MESA</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 1</span> (registrado em ata oficial)</span>
+              </div>
+              <p class="ep-ana">Pronunciamento central em 28/08 (registrado em ata oficial lida em 04/09): <span class="tag-redact">VEREADORA 1</span> denuncia &#x27;machismo estrutural, misoginia e violência política de gênero&#x27;, cita episódio com <span class="tag-redact">VEREADOR D</span> (&#x27;sou obrigado a olhar para sua cara&#x27;) e solicita formalmente formação contra violência política de gênero para a Câmara.</p>
+              <blockquote>&quot;a violência política de gênero é algo real (...) ranço desse machismo estrutural (...) eu não fui eleita para ser violentada politicamente (...) quero solicitar ainda para este ano uma formação sobre violência política de gênero&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #27</span>
+                <span>Nov/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Denúncia de campanha difamatória, assédio familiar e recorte de mãe solo</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADORA 2</span> / <span class="tag-redact">VEREADORA 1</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadora <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana"><span class="tag-redact">VEREADORA 2</span> denuncia ataques virtuais, chacotas e envolvimento de seu filho para gerar conflito doméstico; <span class="tag-redact">VEREADORA 1</span> aponta explicitamente o recorte de gênero e estado civil (&#x27;alvo vulnerável porque é uma mãe solteira de dois filhos&#x27;).</p>
+              <blockquote>&quot;todos esses ataques que eu estou sofrendo todo tipo de violência está afetando minha saúde mental / [<span class="tag-redact">VEREADORA 1</span>]: um alvo vulnerável porque é uma mãe solteira de dois filhos (...) você é um alvo mais fácil&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #28</span>
+                <span>Nov/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Denúncia de tutela masculina sobre o voto das vereadoras na eleição da mesa</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADORA 1</span> / <span class="tag-redact">VEREADORA 2</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadoras <span class="tag-redact">VEREADORA 1</span> e <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana">Na eleição da mesa diretora (13/11), <span class="tag-redact">VEREADORA 1</span> denuncia áudio vazado atribuindo seu voto à influência de um homem (&#x27;o meu voto é meu, de uma mulher, não tem um homem por trás&#x27;) e <span class="tag-redact">VEREADORA 2</span> denuncia tutela masculina (&#x27;parece que aqui nessa Câmara as mulheres não podem pensar não, quem tem que decidir são os homens&#x27;).</p>
+              <blockquote>&quot;o meu voto é meu de uma mulher não tem um homem por trás / [<span class="tag-redact">VEREADORA 2</span>]: parece que aqui nessa câmara as mulheres não podem pensar não quem tem que decidir são os homens&quot;</blockquote>
+            </article>
+            
+            <article class="ep">
+              <div class="ep-head">
+                <span class="ep-num">REGISTRO #29</span>
+                <span>Dez/2026</span>
+                <span class="ep-ts">VÍDEO ORIGINAL · TIMESTAMP PRESERVADO</span>
+              </div>
+              <h3>Denúncia de exclusão em emendas impositivas e esgotamento na última sessão do ano</h3>
+              <div class="ep-meta">
+                <span><strong>Orador(es):</strong> <span class="tag-redact">VEREADORA 1</span></span>
+                <span><strong>Alvo / contexto:</strong> Vereadoras <span class="tag-redact">VEREADORA 1</span> e <span class="tag-redact">VEREADORA 2</span></span>
+              </div>
+              <p class="ep-ana">Na última sessão ordinária de 2026 (11/12), <span class="tag-redact">VEREADORA 1</span> denuncia exclusão das duas únicas vereadoras nas articulações de emendas impositivas, cita o patriarcado e relata esgotamento físico/emocional (&#x27;meu corpo não suporta mais... eu sou violentada recorrentemente&#x27;).</p>
+              <blockquote>&quot;por que que os senhores vereadores acessaram o vereador <span class="tag-redact">VEREADOR F</span> e não acessou a vereadora <span class="tag-redact">VEREADORA 2</span> e a vereadora <span class="tag-redact">VEREADORA 1</span> (...) meu corpo não suporta mais (...) eu sou violentada recorrentemente&quot;</blockquote>
+            </article>
+            
+        </section>
+        
+
+  <footer>
+    <span>Jean Prestes · Exemplo de auditoria temática em áudio e texto (dados preservados)</span>
+    <span>Mapeamento documental para verificação humana — não constitui parecer jurídico</span>
+  </footer>
+</div>
+</body>
+</html>
